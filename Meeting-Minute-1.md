@@ -1,5 +1,5 @@
 
-**Date/Location:** 22nd March 2024, Online Discord meeting.
+**Date/Location:** 24th March 2024, Online Discord meeting.
 
 **Attendees:** Maisha Rahman(MR), Md.Samiul Alim(SS), Mazharul Tumul(MT), Samin Bin Rahman(SR).
 
