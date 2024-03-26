@@ -1,0 +1,55 @@
+
+**Date/Location:** 3rd March 2024, Online Discord meeting.
+
+**Attendees:** Maisha Rahman(MR), Samiul Alim Sami(SS), Mazharul Tumul(MT), Samin Bin Rahman(SR).
+
+**Start Time:** 10:30 PM
+
+**End Time:** 11:35 PM
+
+
+<u>**Decisions:**</u>
+ 
+*  Our project involves creating a web-based E-Commerce site.
+
+*  JavaScript and PHP will be the chosen programming language for development.
+ 
+*  MySQL is selected as the database management system.
+
+*  React will serve as the framework for building the site's front end.
+
+
+<u>**Actions:**</u>
+
+*  Create a Trello Board.
+
+*  Create a GitHub repository for our project.
+
+*  Create a separate channel on Discord for our project to keep track of our work.
+
+*  Select the name and topic for our project.
+
+*  Learn how to use Trello Board, GitHub, and Discord.
+
+
+
+  | Actions | Allocated Team Member(s) | Deadline |
+  |---------|--------------------------|----------|
+  | Create a Trello Board | SS | 22-03-2024 |
+  | Create a GitHub Repository | SS| 22-03-2024|
+  | Create a Discord Channel | SS | 22-03-2024|
+  | Finding a suitable Coding Standard | MT,SR | 06-03-2024 |
+  | SRS | MR, SS| 06-03-2024 |
+  | Documentation TOOL| MT, SR | 06-03-2024 |
+  | Meeting Agenda 1| SS | 23-03-2024 |
+  | Meeting Minute 1| MR | 26-03-2024 |
+
+
+
+
+
+
+
+
+
+                                              
