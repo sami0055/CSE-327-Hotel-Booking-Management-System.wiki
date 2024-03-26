@@ -1,6 +1,6 @@
-### Meeting Minute 01::
+### Meeting Minute 01
 
-### <u>**Date/Location:**</u> 
+### <u>**Date/Location**</u> 
 *  24th March 2024
 *  Online Discord meeting
 * **Start Time:** 10:30 PM
@@ -8,7 +8,7 @@
 
 
 
-### <u>**Attendees:**</u> 
+### <u>**Attendees**</u> 
 *  Maisha Rahman(MR)
 *  Md.Samiul Alim(SS)
 *  Mazharul Tumul(MT)
@@ -16,7 +16,7 @@
 
 
 
-### <u>**Decisions:**</u>
+### <u>**Decisions**</u>
  
 *  Our project involves creating a web-based Hotel Management System site.
 
@@ -27,7 +27,7 @@
 *  React will serve as the framework for building the site's front end.
 
 
-### <u>**Actions:**</u>
+### <u>**Actions**</u>
 
 *  Create a Trello Board.
 
