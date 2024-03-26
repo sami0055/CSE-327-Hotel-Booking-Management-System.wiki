@@ -38,12 +38,12 @@
   | Create a Trello Board | SS | 22-03-2024 |
   | Create a GitHub Repository | SS| 22-03-2024|
   | Create a Discord Channel | SS | 22-03-2024|
-  | Finding a suitable Coding Standard | MT,SR | 06-03-2024 |
-  | SRS | MR, SS| 06-03-2024 |
-  | Documentation TOOL| MT, SR | 06-03-2024 |
   | Meeting Agenda 1| SS | 23-03-2024 |
   | Meeting Minute 1| MR | 26-03-2024 |
-
+  | Finding a suitable Coding Standard | MT,SR | 06-04-2024 |
+  | SRS | MR, SS| 06-04-2024 |
+  | Documentation TOOL| MT, SR | 06-04-2024 |
+ 
 
 
 
