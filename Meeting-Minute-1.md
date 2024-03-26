@@ -1,7 +1,7 @@
 
 **Date/Location:** 3rd March 2024, Online Discord meeting.
 
-**Attendees:** Maisha Rahman(MR), Samiul Alim Sami(SS), Mazharul Tumul(MT), Samin Bin Rahman(SR).
+**Attendees:** Maisha Rahman(MR), Md.Samiul Alim(SS), Mazharul Tumul(MT), Samin Bin Rahman(SR).
 
 **Start Time:** 10:30 PM
 
@@ -10,7 +10,7 @@
 
 <u>**Decisions:**</u>
  
-*  Our project involves creating a web-based E-Commerce site.
+*  Our project involves creating a web-based Hotel management system site.
 
 *  JavaScript and PHP will be the chosen programming language for development.
  
