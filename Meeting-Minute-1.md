@@ -10,7 +10,7 @@
 
 <u>**Decisions:**</u>
  
-*  Our project involves creating a web-based Hotel management system site.
+*  Our project involves creating a web-based Hotel Management System site.
 
 *  JavaScript and PHP will be the chosen programming language for development.
  
