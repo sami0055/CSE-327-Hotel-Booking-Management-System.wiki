@@ -20,11 +20,11 @@
  
 *  Our project involves creating a web-based Hotel Management System site.
 
-*  JavaScript and PHP will be the chosen programming language for development.
+*  JavaScript will be the chosen programming language for development.
  
-*  MySQL is selected as the database management system.
+*  MongoDB is selected as the database management system.
 
-*  React will serve as the framework for building the site's front end.
+*  React.js will be used for the frontend framework and Note.js and Express.js will be used for the backend framework for building the site.
 
 
 ### <u>**Actions**</u>
