@@ -1,5 +1,5 @@
 
-# Software Requirements Specification for Hotel Management System
+# Software Requirements Specification for Hotel Management System(Hotel Lagbo?)
 
 Prepared by:
 
