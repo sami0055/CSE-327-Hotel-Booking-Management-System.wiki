@@ -278,6 +278,7 @@ As a user, I want feedback options for my personal experience.
 ### Appendix A: Glossary
 
 **SRS:** A software requirements specification (SRS) is a description of a software system to be developed. The software requirements specification lays out functional and non-functional requirements, and it may include a set of use cases that describe user interactions that the software must provide to the user for perfect interaction.
+
 **Online_Payment:** This is a system where the users will be able to pay their payments via digital banking systems like bKash, NAGAD or they can also choose to pay in via their respective banks.
 
  
