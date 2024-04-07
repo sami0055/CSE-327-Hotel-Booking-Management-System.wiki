@@ -142,8 +142,28 @@ This web application will function as a hotel management system, catering to two
 ## 4. Requirements
 
 ### 4.1 Functional Requirements
+**1. Sign Up:**
+As a guest, I want to sign up for an account so that I can access booking and reservation features.
 
-**1. Search:**
+**Confirmation:**
+1. When I navigate to the sign-up page, I should see input fields for entering my personal information such as name, email address, and password.
+2. The system should validate the entered email address to ensure it is in the correct format and not already registered.
+3. I should be able to choose a secure password and see real-time feedback on its strength.
+4. After submitting the sign-up form, I should receive a confirmation email to verify my email address.
+5. Upon clicking the verification link in the email, my account should be successfully created, and I should be redirected to the login page.
+
+**2. Log in:**
+As a user, I want to log in to my account to access personalized features and manage my bookings.
+
+**Confirmation:**
+1.When I navigate to the login page, I should see input fields for entering my email address and password.
+2. After entering my credentials, the system should authenticate my identity and log me in if they are correct.
+3. If I enter invalid credentials, I should see an error message indicating that the login attempt failed.
+4. Upon successful login, I should be redirected to my dashboard or profile page where I can access personalized features and manage my bookings.
+5. The system should provide an option for me to reset my password if I forget it, by sending a password reset link to my registered email address.
+5. After clicking the password reset link in the email, I should be redirected to a page where I can securely reset my password and regain access to my account.
+
+**3. Search:**
 As a user of the hotel management system, I want to efficiently find specific guest information, so that I can quickly assist guests, manage reservations, and provide better customer service.
 
 **Confirmation:**
@@ -160,7 +180,7 @@ As a user of the hotel management system, I want to efficiently find specific gu
 9. The search feature should maintain user privacy and data security, ensuring that only authorized personnel can access sensitive guest information.
 10. The search feature should be intuitive and user-friendly, requiring minimal training for users to navigate and utilize effectively.
 
-**2. Booking a Hotel Room:**
+**4. Booking a Hotel Room:**
 As a traveler/User, I want to be able to book a hotel room easily, so that I can secure accommodation for my trip.
 
 **Confirmation:**
@@ -179,7 +199,7 @@ As a traveler/User, I want to be able to book a hotel room easily, so that I can
 13. The system should handle booking requests efficiently, ensuring that multiple users can book rooms simultaneously without conflicts or errors.
 14. In case of any issues or questions during the booking process, the system should provide access to customer support or assistance options.
 
-**3. Cancelling a Reservation:**
+**5. Cancelling a Reservation:**
 As a guest/user, I want to be able to cancel my booking easily and without hassle, so that I can adjust my plans or accommodate unforeseen circumstances.
 
 **Confirmation:**
@@ -194,7 +214,7 @@ As a guest/user, I want to be able to cancel my booking easily and without hassl
 9. As a regular customer, the cancellation process should allow me to cancel my reservation without incurring any cancellation fees or penalties, regardless of the cancellation policy for regular guests.
 10. In case of any issues or questions during the cancellation process, the system should provide access to customer support or assistance options for further help and clarification.
 
-**4. Adding a New Hotel:**
+**6. Adding a New Hotel:**
 As a user, I want to add a new hotel to the system, including its name, location, amenities, and photos, so that I can manage the hotel's information and make it available to stay as a guest.
 
 **Confirmation:**
@@ -206,7 +226,7 @@ As a user, I want to add a new hotel to the system, including its name, location
 - The system should offer a way to select various amenities from a predefined list or add new ones.
 - Upon saving, the system should display a confirmation message and add the new hotel to the list.
 
-**5. Viewing List of Hotels:**
+**7. Viewing List of Hotels:**
 As a user, I want to view a list of all hotels in the system, including their details and basic occupancy information, so that I can easily access and manage hotel data.
 
 **Confirmation:**
@@ -214,7 +234,7 @@ As a user, I want to view a list of all hotels in the system, including their de
 - Each hotel listing should be clickable to view more details, including description, photos, and room availability.
 - The system may show a basic occupancy indicator (e.g., green for available rooms, red for full) for a quick overview.
 
-**6. Editing Hotel Information:**
+**8. Editing Hotel Information:**
 As a user, I want to edit the information of an existing hotel, such as its name, description, images, price per night, and rating so that I can change the hotel's details according to my preference and comfort.
 
 **Confirmation:**
@@ -222,7 +242,7 @@ As a user, I want to edit the information of an existing hotel, such as its name
 - When a hotel is selected, the system should display a detailed view with editable fields for name, city, description, price per night, rating, guest count, and images.
 - The system should save any changes made to the hotel's information and update the list accordingly.
 
-**7. Online Payment:**
+**9. Online Payment:**
 As a hotel user, I want to pay my rent through online payment so that it will be easier for customers.
 
 **Confirmation:**
@@ -230,14 +250,14 @@ As a hotel user, I want to pay my rent through online payment so that it will be
 2. System should provide options for card payments including Visa, Master credit, debit, etc.
 3. System should provide options for cardless payments including direct payments through online banking.
 
-**8. Discounts:**
+**10. Discounts:**
 As a user, I want to know about discounts during rush hours or based on several conditions.
 
 **Confirmation:**
 - System should provide information during rush hours whether any person gets discounts or not or how much the person will get depends on several conditions.
 - System should provide discounts to old customers and coupon holders.
 
-**9. Filtering Rooms and Rental Services:**
+**11. Filtering Rooms and Rental Services:**
 As a user, I want to filter out rooms and rental services according to my needs.
 
 **Confirmation:**
@@ -245,7 +265,7 @@ As a user, I want to filter out rooms and rental services according to my needs.
 2. System should give options for filtered search based on time, persons, or duration of stay, and price range.
 3. System should show recommended staying options for users based on their needs.
 
-**10. Feedback Options:**
+**12. Feedback Options:**
 As a user, I want feedback options for my personal experience.
 
 **Confirmation:**
