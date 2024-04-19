@@ -15,4 +15,5 @@
 - Assign three members to create the Use Case diagram.
 - Assign two or three members to complete the use case details.
 - Each member should draft their UI (User Interface).
+- Assign three members to create the class diagram
 
