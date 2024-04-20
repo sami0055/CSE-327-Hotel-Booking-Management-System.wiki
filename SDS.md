@@ -1,13 +1,13 @@
 ## Use Case: Searching for Hotels
 
-### Scenario:
+## Actor:
 As a user, I want to search for hotels in a specific location and view the search results.
 
-### Preconditions:
+## Preconditions:
 - The user is logged into the system.
 - The user is on the homepage of the application.
 
-### Main Success Scenario:
+## Main Success Scenario:
 1. **Search for Hotels:**
    - The user fills in the location field with the desired destination, for example "Chittagong".
    - The user clicks on the search button.
@@ -18,11 +18,11 @@ As a user, I want to search for hotels in a specific location and view the searc
 
 
 
-### Postconditions:
+## Postconditions:
 - The user can view the list of hotels available in the specified destination.
 - The user can proceed with further actions such as viewing hotel details, making bookings, or refining the search criteria.
 
-### Exceptions:
+## Exceptions:
 - **Technical Failure**: If there is a technical issue (e.g., server error, database connection error) during the search process, the system displays a generic error message and logs the issue for further investigation.
 - **Unauthorized Access**: If the user is not authenticated or their session expires during the search process, the system redirects them to the login page and prompts them to log in again.
 - **Invalid Location**: If the user enters an invalid or unrecognized location, the system may display an error message prompting the user to enter a valid location.
@@ -183,3 +183,132 @@ As a user, I want to search for hotels in a specific location and view the searc
 - If a system error or technical issue is preventing the search functionality from working properly:
   1. The system displays an error message informing the guest about the issue.
   2. The guest may try again later or contact customer support for assistance.
+
+
+## Use Case: Online Hotel Payment
+## Actors
+- Guest: The person who wants to pay for their hotel stay.
+## Preconditions
+- The guest has a confirmed hotel reservation.
+- The guest is logged in to their account on the hotel website or a booking platform.
+- The hotel's online payment system is operational and secure.
+## Postconditions
+- The guest's hotel stay is successfully paid for.
+- The guest receives a confirmation email or receipt for their payment.
+## Scenario
+1. Guest selects payment method: The guest views their reservation details and selects the "Make Payment" option. They are presented with a list of available online payment methods, including:
+
+- Mobile Wallets: PayPal, Bkash, Nagad, etc.
+- Card Payments: Visa, Mastercard (credit and debit)
+Direct Online Banking: Secure connection for payments through the guest's bank
+2. Guest enters payment details: Depending on the chosen method, the guest securely enters their payment information, such as:
+
+Login credentials for mobile wallets
+Card number, expiration date, and CVV code
+Online banking login information (within a secure environment)
+3. System validates and processes payment: The system securely transmits the payment information to the payment processor for validation and authorization.
+
+Upon successful authorization, the system captures the payment and marks the reservation as paid.
+
+4. Guest receives confirmation: The guest receives a confirmation email or message on the platform notifying them that their payment has been successful. They may also have access to a downloadable receipt.
+
+## Exception
+- If the payment is declined by the payment processor, the guest is notified and prompted to choose a different payment method or contact the hotel for assistance.
+- If a system error occurs during the payment process, the guest is informed and advised to try again later or contact the hotel.
+
+## Use Case: Identifying Hotel Discounts
+## Actors
+- Guest: The person searching for a hotel room.
+## Preconditions
+- The guest is on the hotel website or a booking platform.
+- The hotel's discount rules are configured in the system.
+## Postconditions
+- The guest is presented with the applicable discounts (if any) based on their search criteria and eligibility.
+## Scenario
+1. Guest defines search criteria: The guest enters their desired location, travel dates, and number of guests.
+
+2. System identifies potential discounts: The system analyzes the guest's search criteria against pre-defined discount rules. These rules may include:
+
+- Time-based Discounts: Discounts offered during specific periods, such as weekdays, weekends, or off-season.
+- Length of Stay Discounts: Discounts for longer stays (e.g., weekly or monthly rates).
+- Loyalty Program Discounts: Discounts offered to returning guests based on their membership tier.
+- Promotional Codes: Discounts applied upon entering a valid coupon code.
+3. System displays applicable discounts: If any discounts apply, the system highlights them during the search results or on the booking page. This may include information such as:
+
+- Discount percentage or amount
+- Eligibility requirements (e.g., minimum stay, specific room type)
+
+4. Guest selects room and discount (optional): If a discount applies and the guest chooses to take advantage of it, they can select the desired room while confirming the discount is applied.
+
+## Exception
+- If the system encounters an error while retrieving discount information, the guest is informed and advised to contact the hotel for assistance.
+
+
+## Use Case: Providing Hotel Feedback
+## Actors 
+- Guest: The person who recently stayed at the hotel.
+## Preconditions
+The guest has completed their hotel stay.
+The guest has access to the hotel's feedback system (e.g., online survey, email invitation).
+## Postconditions
+The guest submits their feedback about their hotel experience.
+The hotel receives valuable insights to improve guest satisfaction.
+## Scenario
+1. Guest receives feedback request: After checkout, the guest receives a notification through email or within the hotel app inviting them to provide feedback.
+
+2. Guest chooses feedback method: The system offers various options for the guest to share their experience, such as:
+
+- Online Survey: A user-friendly online questionnaire with multiple-choice questions, rating scales, and open-ended sections for comments.
+- Email Feedback: An email address dedicated to receiving guest feedback, allowing guests to express their experience in detail.
+- In-app Feedback: A built-in feedback form within the hotel's mobile app for convenient on-the-go feedback.
+3. Guest provides feedback: Depending on the chosen method, the guest can provide feedback through:
+
+Selecting star ratings for various aspects like cleanliness, service, amenities.
+Answering multiple-choice questions regarding their stay experience.
+Writing detailed comments about their stay, including positive aspects, areas for improvement, and suggestions.
+
+4. System collects and stores feedback: The hotel's system securely collects and stores all guest feedback for analysis.
+
+## Exception:
+	If any system failure occurs during feedback submission process:
+1. System will display error message as try again after sometime
+2. System will give an option as send crash report 
+
+
+
+## Use Case: Filtering Rooms and Rental Services Based on customer requirements
+## Actors 
+- Guest: The person searching for a hotel room or rental service.
+## Preconditions
+The guest is on the hotel website or a booking platform with access to search functionalities.
+The system has access to a database of available rooms and rental services.
+## Postconditions
+The guest is presented with a refined list of options that match their specific needs and preferences.
+Scenario
+1. Guest defines search criteria: The guest starts by entering their desired location and travel dates.
+
+2. System displays initial results: The system displays a preliminary list of available rooms or rental services based on the location and dates.
+
+3. Guest applies filters: The guest utilizes the provided filtering options to narrow down the results according to their preferences. These filters might include:
+
+- Budget: A price range slider or specific price per night options.
+- Time: Ability to filter by arrival and departure times (if applicable).
+- Persons: Option to specify the number of guests staying.
+- Duration of Stay: Filter by minimum or maximum stay length.
+- Other Preferences (optional): Additional filters based on specific needs, such as room type (e.g., king bed, multiple bedrooms), amenities (e.g., pool, Wi-Fi), or property type (e.g., hotel, apartment).
+4. System refines results: The system dynamically updates the search results based on the applied filters, showing only options that meet all the guest's criteria.
+
+5. Guest selects a room/rental service (optional): Once satisfied with the filtered options, the guest can choose a specific room or rental service for further details and booking.
+
+## Exception: 
+	If any system failure occurs during filtering process:
+1.System will show an error message as expected results are currently unavailable or services in these range are unavailable
+
+2. System will give option and show a message as for further assistance and exclusive services please contact with reception or manager
+
+3. System will show contact options as phone numbers or other options for contact 
+
+
+## Use Case Diagram:
+
+![UsecaseDiagram](https://github.com/sami0055/CSE-327-Hotel-Booking-Management-System/assets/83569514/9e3bbb4d-2921-40c2-a0db-579568dfac98)
