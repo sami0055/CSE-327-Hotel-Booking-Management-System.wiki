@@ -312,3 +312,7 @@ Scenario
 ## Use Case Diagram:
 
 ![UsecaseDiagram drawio (4) (1)](https://github.com/BunnyWarlock/CSE327-team-project-Ecommerce-Website/assets/83569514/083ca0c9-f88d-4713-9b0c-f7c56bf91664)
+
+
+## Class Diagram
+![ClassDiagram drawio](https://github.com/sami0055/CSE-327-Hotel-Booking-Management-System/assets/83569514/cb3699be-c845-4094-a17d-60b42ba233fc)
