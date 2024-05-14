@@ -36,6 +36,58 @@ In conclusion, both Docusaurus and JSDoc offer valuable functionalities for our 
 * We have a smaller project with a simpler documentation requirement.
 
 By carefully considering our project's specific needs and resources, we can make an informed decision about which tool will best serve our documentation goals. So, we choose JSDoc as our primary goal is automatic documentation generation directly from our code, improving code readability and developer experience.
+## How to work with JSDoc:
+### Install JSDoc:
+We need install JSDoc globally using npm (Node Package Manager) by running:
+npm install -g jsdoc
+### Create a Configuration File:
+Create a 'jsdoc.json' or 'jsdoc.conf.json' file in the root directory of your project. This file specifies the configuration options for JSDoc. Here's a basic example:
+
+{
+  "source": {
+    "include": ["src"],
+    "exclude": ["node_modules"]
+  },
+  "opts": {
+    "destination": "./docs"
+  }
+}
+
+This configuration tells JSDoc to generate documentation for files in the 'src' directory and exclude 'node_modules', and output the documentation to the 'docs' directory.
+
+### Add JSDoc Comments:
+Add JSDoc comments to your JavaScript code. These comments start with '/**' and end with '*/', and we use special tags within them to document our code. Here's an example:
+
+/**
+ * Represents a person.
+ * @constructor
+ * @param {string} name - The name of the person.
+ * @param {number} age - The age of the person.
+ */
+function Person(name, age) {
+    this.name = name;
+    this.age = age;
+}
+
+/**
+ * Get the name of the person.
+ * @returns {string} The name of the person.
+ */
+Person.prototype.getName = function() {
+    return this.name;
+};
+
+### Generate Documentation:
+jsdoc -c jsdoc.json
+
+
+This will generate HTML documentation based on your JSDoc comments and configuration.
+
+### View Documentation:
+to open the generated 'HTML' files in the 'docs' directory in our browser to view the documentation.
+
+
+
 
 
 
