@@ -86,6 +86,10 @@ This will generate HTML documentation based on your JSDoc comments and configura
 ### View Documentation:
 to open the generated 'HTML' files in the 'docs' directory in our browser to view the documentation.
 
+### Youtube link for Install and some use of JSDoc:  
+
+[Step-by-Step Guide to JSDoc and TypeScript in Modern JavaScript Projects](https://youtu.be/oH_-6TyxVhI?si=CST_QkNX-NwcPqkG)
+
 
 
 
