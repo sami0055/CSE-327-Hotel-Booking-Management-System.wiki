@@ -37,9 +37,14 @@ In conclusion, both Docusaurus and JSDoc offer valuable functionalities for our 
 
 By carefully considering our project's specific needs and resources, we can make an informed decision about which tool will best serve our documentation goals. So, we choose JSDoc as our primary goal is automatic documentation generation directly from our code, improving code readability and developer experience.
 ## How to work with JSDoc:
+### Youtube link for Install and some use of JSDoc:  
+
+[Step-by-Step Guide to JSDoc and TypeScript in Modern JavaScript Projects](https://youtu.be/oH_-6TyxVhI?si=CST_QkNX-NwcPqkG)
+
 ### Install JSDoc:
 We need install JSDoc globally using npm (Node Package Manager) by running:
 npm install -g jsdoc
+
 ### Create a Configuration File:
 Create a 'jsdoc.json' or 'jsdoc.conf.json' file in the root directory of your project. This file specifies the configuration options for JSDoc. Here's a basic example:
 
@@ -86,9 +91,7 @@ This will generate HTML documentation based on your JSDoc comments and configura
 ### View Documentation:
 to open the generated 'HTML' files in the 'docs' directory in our browser to view the documentation.
 
-### Youtube link for Install and some use of JSDoc:  
 
-[Step-by-Step Guide to JSDoc and TypeScript in Modern JavaScript Projects](https://youtu.be/oH_-6TyxVhI?si=CST_QkNX-NwcPqkG)
 
 
 
