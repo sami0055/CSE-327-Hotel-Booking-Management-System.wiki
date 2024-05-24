@@ -317,4 +317,4 @@ Scenario
 
 
 ## Class Diagram
-![ClassDiagram drawio](https://github.com/sami0055/CSE-327-Hotel-Booking-Management-System/assets/83569514/cb3699be-c845-4094-a17d-60b42ba233fc)
+![Class_Diagram_cse-327 drawio](https://github.com/sami0055/CSE-327-Hotel-Booking-Management-System/assets/83569514/dfdc2ae4-0cc7-4803-b9fa-1c488990dfbc)
